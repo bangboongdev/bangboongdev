@@ -1,14 +1,53 @@
 ### Hi, I'm Bang — TypeScript, Vue 3 & Browser Automation Engineer
 
-I build **Chrome Manifest V3 extensions**, **Vue 3 + TypeScript applications**, **Playwright end-to-end test suites**, and **custom MCP / AI agent tooling** with strict boundaries, automated verification, and clean handoffs.
+I build production-minded **Chrome Manifest V3 extensions**, **Playwright E2E test suites**, **Vue 3 + TypeScript applications**, and **custom MCP / AI agent tooling** with strict security boundaries, automated verification, and clean handoffs.
 
-#### What I work on
-- **Chrome MV3 Extensions:** typed messaging, versioned `chrome.storage`, Shadow DOM UI, least-privilege permissions, Chrome Web Store pre-submission audits
-- **Web & Frontend:** Vue 3, TypeScript, Vite, Pinia, Vitest, Playwright E2E
-- **Automation & AI Tooling:** Playwright workflows, custom MCP servers, reproducible CLI/CI pipelines
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Chrome MV3](https://img.shields.io/badge/Chrome_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square)
 
-#### Featured Project
-- **[vue-mv3-extension-kit](https://github.com/bangboongdev/vue-mv3-extension-kit)** — Minimal, tested Vue 3 + TypeScript starter for Chrome MV3 extensions with zod-validated messaging, versioned storage migrations, `TRUSTED_CONTEXTS` isolation, Playwright E2E on the real unpacked extension, and a 12-rule pre-submission audit CLI.
+---
 
-#### Collaboration
-- Available for **fixed-price tasks, open-source bounties, and async remote contracts** (text-first communication, `UTC+7`).
+### What I Build
+
+| Area | Focus & Deliverables |
+|---|---|
+| **Chrome MV3 Extensions** | New extensions, MV2 to MV3 migrations, Shadow DOM UI, `TRUSTED_CONTEXTS` storage isolation, resolving Chrome Web Store rejections |
+| **Custom MCP & AI Tooling** | Typed TypeScript MCP servers for internal tools, reproducible verification harnesses, CI-gated agent workflows |
+| **Playwright E2E & QA** | Real-browser E2E suites (including unpacked extensions & strict CSP pages), Selenium to Playwright TypeScript migrations |
+| **Vue 3 + TypeScript Apps** | Clean Composition API architecture, schema validation at boundaries, maintainable Vitest coverage |
+
+---
+
+### Featured Project: [vue-mv3-extension-kit](https://github.com/bangboongdev/vue-mv3-extension-kit)
+
+[![CI](https://github.com/bangboongdev/vue-mv3-extension-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/bangboongdev/vue-mv3-extension-kit/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+
+A small, readable, tested starter for **Chrome Manifest V3** extensions with Vue 3 and TypeScript — shipped with a working **Margin Notes** demo extension.
+
+<img src="https://raw.githubusercontent.com/bangboongdev/vue-mv3-extension-kit/main/docs/screenshots/demo.gif" alt="Margin Notes Chrome MV3 demo" width="760" />
+
+- **Tests:** 196 Vitest unit/component tests (`86.7%` statement coverage) + 16 Playwright E2E specs running against the real unpacked extension (including strict `default-src 'none'` CSP and storage isolation checks).
+- **Pre-submission Audit CLI:** 12 automated rules (`A01`–`A12`) checking `dist/` for broad host patterns, remote scripts, `eval`, CSP issues, source maps, and e2e/debug flags — every exception requires a written `reason`.
+- **Security Boundaries:** Stateless ES-module service worker, zod-validated messaging (`jitless` mode for MV3 CSP), sender policy checks, and `chrome.storage.local.setAccessLevel({ accessLevel: 'TRUSTED_CONTEXTS' })`.
+- **Reproducible Packaging & Docs:** Deterministic ZIP + `.sha256` output on every build, 6 Architecture Decision Records (`docs/adr/`), and full GitHub Actions CI.
+
+---
+
+### How I Work
+
+- **Verified before handoff:** Typecheck, lint, unit/component tests, and real-browser E2E pass in CI before delivery.
+- **Least-privilege by default:** Per-site optional permissions, strict CSP compatibility, and explicit boundary validation.
+- **Async text-first workflow:** Clear specs, written ADRs, and structured updates (`UTC+7`).
+
+### Collaboration
+
+Available for **fixed-price tasks, open-source bounties, and async remote contracts**.
