@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Role-AI_Systems_%26_Multi--Agent_Engineer-0F172A?style=flat-square&labelColor=0284C7" alt="Role" />
   <img src="https://img.shields.io/badge/Core-Orchestrator_%C2%B7_Harness_%C2%B7_Skills_%C2%B7_MCP-0F172A?style=flat-square&labelColor=0D9488" alt="Core" />
   <img src="https://img.shields.io/badge/UI%2FUX-Design_Systems_%26_Micro--Frontends-0F172A?style=flat-square&labelColor=059669" alt="UI/UX" />
-  <img src="https://img.shields.io/badge/Availability-Remote_%C2%B7_Fixed--Price_%C2%B7_Bounties_(UTC%2B7)-0F172A?style=flat-square&labelColor=2563EB" alt="Availability" />
+  <a href="https://bangboongdev.github.io"><img src="https://img.shields.io/badge/Live_Portfolio-bangboongdev.github.io-0F172A?style=flat-square&labelColor=1D4ED8" alt="Live Portfolio" /></a>
 </p>
 
 ---
@@ -72,6 +72,14 @@ A small, readable, tested starter for **Chrome Manifest V3** extensions with Vue
 - **Pre-submission Audit CLI:** 12 automated rules (`A01`–`A12`) checking `dist/` for broad host patterns, remote scripts, `eval`, CSP issues, source maps, and e2e/debug flags — every exception requires a written `reason`.
 - **Security Boundaries:** Stateless ES-module service worker, zod-validated messaging (`jitless` mode for MV3 CSP), sender policy checks, and `chrome.storage.local.setAccessLevel({ accessLevel: 'TRUSTED_CONTEXTS' })`.
 - **Reproducible Packaging & Docs:** Deterministic ZIP + `.sha256` output on every build, 6 Architecture Decision Records (`docs/adr/`), and full GitHub Actions CI.
+
+#### 3. [bangboongdev.github.io](https://bangboongdev.github.io) — Live Portfolio & UI/UX Design System Workbench
+
+[![Repo](https://img.shields.io/badge/Source-bangboongdev.github.io-0F172A?style=flat-square&labelColor=334155)](https://github.com/bangboongdev/bangboongdev.github.io)
+![Zero Build](https://img.shields.io/badge/Stack-Pure_CSS_Tokens_%2B_ESM-047857?style=flat-square)
+
+- **Interactive Design System:** Live Surface (`Paper` / `Obsidian`), Accent (`Cobalt` / `Forest` / `Vermilion`), and Density (`Standard` / `Compact`) token switcher with instant CSS readout and copy action.
+- **Allowed-Paths Gate Simulator:** Browser-based demo showing real-time `PASS` / `FAIL` gate checks against `src/**` and `tests/**`, paired with schema-validated UI controls and responsive Playwright verification (`1440×900` & `390×844`).
 
 ---
 
