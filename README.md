@@ -26,7 +26,9 @@ I build production-minded **Chrome Manifest V3 extensions**, **Playwright E2E te
 
 ---
 
-### Featured Project: [vue-mv3-extension-kit](https://github.com/bangboongdev/vue-mv3-extension-kit)
+### Featured Projects
+
+#### 1. [vue-mv3-extension-kit](https://github.com/bangboongdev/vue-mv3-extension-kit)
 
 [![CI](https://github.com/bangboongdev/vue-mv3-extension-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/bangboongdev/vue-mv3-extension-kit/actions/workflows/ci.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
@@ -39,6 +41,17 @@ A small, readable, tested starter for **Chrome Manifest V3** extensions with Vue
 - **Pre-submission Audit CLI:** 12 automated rules (`A01`–`A12`) checking `dist/` for broad host patterns, remote scripts, `eval`, CSP issues, source maps, and e2e/debug flags — every exception requires a written `reason`.
 - **Security Boundaries:** Stateless ES-module service worker, zod-validated messaging (`jitless` mode for MV3 CSP), sender policy checks, and `chrome.storage.local.setAccessLevel({ accessLevel: 'TRUSTED_CONTEXTS' })`.
 - **Reproducible Packaging & Docs:** Deterministic ZIP + `.sha256` output on every build, 6 Architecture Decision Records (`docs/adr/`), and full GitHub Actions CI.
+
+#### 2. [agent-harness-loop](https://github.com/bangboongdev/agent-harness-loop)
+
+[![CI](https://github.com/bangboongdev/agent-harness-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/bangboongdev/agent-harness-loop/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+
+A TypeScript CLI and stdio MCP server that enforces **allowed-paths gates**, **real verification commands**, and **Markdown evidence reports** in coding-agent workflows.
+
+- **MCP Server (`@modelcontextprotocol/sdk` + Zod):** Exposes 4 typed tools (`list_tasks`, `claim_task`, `check_gate`, `submit_evidence`) tested end-to-end with the official MCP Client SDK over `InMemoryTransport`.
+- **Allowed-Paths Gate:** Inspects actual workspace diffs via `git status --porcelain -uall` and blocks out-of-scope edits, absolute paths, and `..` traversal before any task can pass.
+- **Server-Side Verification & Evidence:** Executes configured `verify[]` commands with timeouts and writes `.harness/evidence/<taskId>.md` before marking tasks `done` (18 Vitest unit & integration tests, `89.5%` statement coverage).
 
 ---
 
