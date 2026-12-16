@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Bang Dev — AI Systems Engineer, Full-Stack TypeScript, Browser Automation">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="86%" cy="82%" r="46%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="260" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowCyan)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowEmerald)" />
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#1E293B" stroke-width="2" />
+  <rect x="64" y="42" width="140" height="4" rx="2" fill="url(#accentLine)" />
+
+  <text x="64" y="96" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1.5">
+    BANG DEV
+  </text>
+
+  <text x="64" y="136" fill="#94A3B8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">
+    AI Systems Engineer &#xB7; Full-Stack TypeScript &#xB7; Browser Automation
+  </text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    <rect x="64" y="178" width="194" height="34" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" />
+    <text x="161" y="200" text-anchor="middle" fill="#BAE6FD">MCP &amp; Agent Harnesses</text>
+
+    <rect x="274" y="178" width="128" height="34" rx="8" fill="#0F172A" stroke="#2DD4BF" stroke-opacity="0.45" />
+    <text x="338" y="200" text-anchor="middle" fill="#99F6E4">Chrome MV3</text>
+
+    <rect x="418" y="178" width="150" height="34" rx="8" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45" />
+    <text x="493" y="200" text-anchor="middle" fill="#A7F3D0">Playwright E2E</text>
+
+    <rect x="584" y="178" width="154" height="34" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" />
+    <text x="661" y="200" text-anchor="middle" fill="#BAE6FD">Vue 3 &amp; Node.js</text>
+
+    <rect x="754" y="178" width="184" height="34" rx="8" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45" />
+    <text x="846" y="200" text-anchor="middle" fill="#A7F3D0">CI-Verified Delivery</text>
+  </g>
+</svg>
